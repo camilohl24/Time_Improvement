@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Backend/Backend.csproj" Id="652fb65d-1318-4e4b-8f64-abb904b933a9" />
+  <Project Path="Time_Improvement/Time_Improvement.csproj" Id="c6e09b4e-e1c1-4d43-abe8-b7b96b6f3414" />
+</Solution>
